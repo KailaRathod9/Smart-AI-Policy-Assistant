@@ -38,3 +38,4 @@ The first run downloads the embedding model and `google/flan-t5-base`. Internet 
 - Embeddings are used for retrieval only. The LLM receives retrieved text chunks, not the numeric vectors.
 - Scanned image-only PDFs need OCR; PyPDFLoader extracts selectable PDF text.
 - Answers are only as reliable as the source PDF. Use approved policy documents, not sample values, for real employee guidance.
+# Smart-AI-Policy-Assistant
