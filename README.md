@@ -28,7 +28,14 @@ pip install -r requirements.txt
 ```
 
 - Put your searchable policy PDF in `documents/` and name it `company_policy.pdf`.
-- Run `main.py`.
+- $ cd <application-name>
+
+	$ python -m venv venv
+
+	$ venv\Scripts\activate
+
+- Run `main.py`.                 -> For local in terminal
+- Run `streamlit run streamlit_app.py`       ->To run on browser using local host : `https://localhost:8501`
 
 The first run downloads the embedding model and `google/flan-t5-base`. Internet access and several GB of free disk/RAM may be needed. This is CPU-configured; inference can be slow.
 
