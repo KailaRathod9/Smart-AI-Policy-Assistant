@@ -1,0 +1,11 @@
+
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers==3.4.1
+transformers==4.48.3
+torch
+pypdf
+scikit-learn
+numpy
+streamlit
